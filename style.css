@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.navbar{
+    width: 100vw;
+    height: 20%;
+    background-color: #FD6569;
+    padding: 10px;
+    
+}
+.container{
+    padding: 10px;
+}
+
+.book-container{
+    padding: 15px;
+    width: 25%;
+    height: 40%;
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+    margin: 30px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.book-container h2{
+    color: #FD6569;
+    margin-bottom: 5px;
+}
+.book-container h4{
+    margin-bottom: 5px;
+}
+.book-container p{
+    margin-bottom: 5px;
+}
+
+.book-container button{
+    background-color: #FD6569;
+    border: none;
+    border-radius: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 5px;
+    
+
+}
+
+.add-button{
+    background-color: #FD6569;
+    border-radius: 100%;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 30px;
+    position: fixed;
+    right: 30px;
+    bottom: 20px;
+
+}
+.pop-overlay{
+        background-color: black;
+        opacity: 0.8;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        display: none;
+
+    }
+.pop-box{
+    background-color: #FD6569;
+    width: 30%;
+    
+    left: 35%;
+     z-index: 2;
+    position: absolute;
+    top: 20%;
+    padding: 40px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    border-radius: 10px;
+    z-index: 2;
+    display: none;
+    
+
+}  
+
+.pop-box input{
+    background-color: transparent;
+    border: none;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    font-size: 15px;
+    border-bottom: black 2px solid;
+    
+
+}
+.pop-box textarea{
+    background-color: transparent;
+   
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    font-size: 15px;
+    border: black 2px solid;
+}
+.pop-box input::placeholder{
+    color: black;
+}
+
+.pop-box textarea::placeholder{
+    color: black;
+}
+
+.pop-book{
+    background-color: black;
+    border: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: white;
+    margin: 5px;
+
+}
+#can-button{
+    background-color: black;
+    border: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: white;
+    margin: 5px;
+}
+
+.pop-box input:focus{
+    outline: none;
+
+}
+.pop-box textarea:focus{
+    outline: none;
+
+}

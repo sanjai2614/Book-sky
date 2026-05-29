@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+
+<body>
+    <div class="navbar">
+        <h1>Book Store</h1>
+    </div>
+
+    <div class="container">
+        <div class="book-container">
+            <h2>Sanjai</h2>
+            <h4>Programmer</h4>
+            <p>Add + Button to create a New Book and save it and enjoy!
+                You Delete it also if can't need... 
+            </p>
+            <button onclick="deletebook(event)">Delete</button>
+        </div>
+        
+        <div class="pop-overlay"></div>
+        <div class="pop-box">
+            <h2>Add Book</h2>
+            <form action="">
+                <input type="text" placeholder="Enter Titile" id="title">
+                <input type="text" placeholder="Enter Author" id="author">
+                <textarea name="" id="para" placeholder="Enter Description"></textarea>
+                <button class="pop-book">Add</button>
+                <button id="can-button">Cancel</button>
+            </form>
+
+        </div>
+
+        <button class="add-button" id="add-pop-button">+</button>
+    </div>
+</body>
+
+</html>
