@@ -11,7 +11,7 @@ addbttn.addEventListener("click", function () {
 
 var cancelpop= document.getElementById('can-button')
 
-cancelpop.addEventListener('click',function(){
+cancelpop.addEventListener('click',function(e){
 
     event.preventDefault()
 popover.style.display = "none"
@@ -38,6 +38,9 @@ addbook.addEventListener('click',function(e){
     container.append(div)
     popover.style.display = "none"
     popbox.style.display = "none"
+    booktitle.value=''
+    bookauthor.value=''
+    para.value=''
 })
 
 
